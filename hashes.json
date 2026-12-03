@@ -1,15 +1,15 @@
 {
   "hashes": {
-    "aarch64-darwin": "sha256-gaerz0WH4tSP+BQgakGun/OTfv7BVetOdNS6A05ngjM=",
-    "aarch64-linux": "sha256-bHOQo5GRewwkGhUwsu+0CsclXZosSd02P1x9yBeK2us=",
-    "x86_64-darwin": "sha256-WbMViQIblvaBfgTG5NDKXukpIzo54RrsNfH7ibgneqw=",
-    "x86_64-linux": "sha256-G/UJ6AVbAGk78U0WI/10cSp8bBB1ZeKs84BElE51Ndc="
+    "aarch64-darwin": "sha256-xiX+SvapNRuA8R7ss5MqWEhL08g91x3+RCj74ycxe3s=",
+    "aarch64-linux": "sha256-2rxi2zMlRaQ6j6F2/v2ZKUUn3fRNiCdypqm1J0MKLpo=",
+    "x86_64-darwin": "sha256-OIEozOUv949PKOxyo9PpmyN8jEdLFrt+QGk51CA1ZEs=",
+    "x86_64-linux": "sha256-xwpDyy+7+XJKq6LH+kcST1r0NPOCCD+rAVCOCO1RyTw="
   },
   "urls": {
-    "aarch64-darwin": "https://opencode.ai/files/bin/2.4.3/opencode-darwin-arm64.zip",
-    "aarch64-linux": "https://opencode.ai/files/bin/2.4.3/opencode-linux-arm64.tar.gz",
-    "x86_64-darwin": "https://opencode.ai/files/bin/2.4.3/opencode-darwin-x64.zip",
-    "x86_64-linux": "https://opencode.ai/files/bin/2.4.3/opencode-linux-x64.tar.gz"
+    "aarch64-darwin": "https://opencode.ai/files/bin/2.4.4/opencode-darwin-arm64.zip",
+    "aarch64-linux": "https://opencode.ai/files/bin/2.4.4/opencode-linux-arm64.tar.gz",
+    "x86_64-darwin": "https://opencode.ai/files/bin/2.4.4/opencode-darwin-x64.zip",
+    "x86_64-linux": "https://opencode.ai/files/bin/2.4.4/opencode-linux-x64.tar.gz"
   },
-  "version": "2.4.3"
+  "version": "2.4.4"
 }
